@@ -1,0 +1,3564 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-06T21:46:49Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/19402810",
+      "properties": {
+        "@id": "relation/19402810",
+        "addr:housenumber": "2",
+        "addr:street": "Cycas Lane",
+        "building": "yes",
+        "name": "DigiCo BNE1",
+        "operator": "DigiCo",
+        "ref": "BNE1",
+        "telecom": "data_center",
+        "type": "multipolygon",
+        "website": "https://www.digi-co.com.au/location/brisbane-bne1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0914557,
+          -27.4158325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19402811",
+      "properties": {
+        "@id": "relation/19402811",
+        "addr:housenumber": "4",
+        "addr:street": "Cycas Lane",
+        "building": "yes",
+        "name": "DigiCo BNE2",
+        "operator": "DigiCo",
+        "ref": "BNE2",
+        "telecom": "data_center",
+        "type": "multipolygon",
+        "website": "https://www.digi-co.com.au/location/brisbane-bne2/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0921722,
+          -27.4165986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23716846",
+      "properties": {
+        "@id": "way/23716846",
+        "addr:housenumber": "25",
+        "addr:postcode": "2113",
+        "addr:street": "Waterloo Road",
+        "addr:suburb": "Macquarie Park",
+        "building": "office",
+        "name": "Fujitsu North Ryde Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1318936,
+          -33.7867076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/50637197",
+      "properties": {
+        "@id": "way/50637197",
+        "addr:housenumber": "470",
+        "addr:street": "Northbourne Avenue",
+        "building": "yes",
+        "name": "TransACT Telehouse",
+        "operator": "TransACT",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1344712,
+          -35.2517038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/59807454",
+      "properties": {
+        "@id": "way/59807454",
+        "addr:housenumber": "34-42",
+        "addr:postcode": "2620",
+        "addr:state": "ACT",
+        "addr:street": "Sheppard Street",
+        "addr:suburb": "Hume",
+        "addr:unit": "1",
+        "building": "yes",
+        "contact:facebook": "https://www.facebook.com/ironmountain",
+        "contact:linkedin": "https://www.linkedin.com/company/iron-mountain",
+        "contact:twitter": "https://x.com/ironmountain",
+        "contact:youtube": "https://www.youtube.com/user/ironmountain",
+        "name": "Iron Mountain",
+        "operator": "Iron Mountain",
+        "operator:wikidata": "Q1673079",
+        "phone:AU": "1300 476 668",
+        "telecom": "data_center",
+        "website": "https://www.ironmountain.com/en-au",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.170102,
+          -35.3876319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/59807473",
+      "properties": {
+        "@id": "way/59807473",
+        "addr:housenumber": "54",
+        "addr:postcode": "2620",
+        "addr:state": "ACT",
+        "addr:street": "Sheppard Street",
+        "addr:suburb": "Hume",
+        "building": "yes",
+        "email": "contact@cdc.com",
+        "name": "CDC Hume Datacentre 2",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "H2",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/hume-campus-one/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1678664,
+          -35.3890205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/77626243",
+      "properties": {
+        "@id": "way/77626243",
+        "addr:housenumber": "19",
+        "addr:street": "Battye Street",
+        "building": "yes",
+        "name": "Canberra 1",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "C1",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/canberra-data-centres/c1-canberra",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.0962389,
+          -35.2453222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/100109132",
+      "properties": {
+        "@id": "way/100109132",
+        "addr:housenumber": "400",
+        "addr:postcode": "2007",
+        "addr:state": "NSW",
+        "addr:street": "Harris Street",
+        "addr:suburb": "Ultimo",
+        "building": "data_center",
+        "building:levels": "6",
+        "name": "DigiCo SYD1",
+        "operator": "DigiCo",
+        "ref": "SYD1",
+        "source": "nearmap",
+        "telecom": "data_center",
+        "website": "https://www.digi-co.com.au/location/sydney-syd1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1976983,
+          -33.8756022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/117986093",
+      "properties": {
+        "@id": "way/117986093",
+        "addr:housenumber": "125",
+        "addr:street": "Frome Street",
+        "building": "commercial",
+        "building:levels": "6",
+        "name": "NextDC A1",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6078577,
+          -34.9256934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132394561",
+      "properties": {
+        "@id": "way/132394561",
+        "addr:housenumber": "461",
+        "addr:postcode": "3207",
+        "addr:street": "Williamstown Road",
+        "addr:suburb": "Port Melbourne",
+        "building": "yes",
+        "name": "Interactive 2 Data Centre",
+        "operator": "Interactive",
+        "telecom": "data_center",
+        "website": "https://www.interactive.com.au/services/data-centres/locations/melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9355126,
+          -37.8324566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132394564",
+      "properties": {
+        "@id": "way/132394564",
+        "addr:housenumber": "437",
+        "addr:postcode": "3207",
+        "addr:street": "Williamstown Road",
+        "addr:suburb": "Port Melbourne",
+        "building": "yes",
+        "name": "Interactive 2 Data Centre",
+        "operator": "Interactive",
+        "telecom": "data_center",
+        "website": "https://www.interactive.com.au/services/data-centres/locations/melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9347834,
+          -37.8326139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173161522",
+      "properties": {
+        "@id": "way/173161522",
+        "addr:housenumber": "55",
+        "addr:postcode": "2009",
+        "addr:street": "Pyrmont Bridge Road",
+        "addr:suburb": "Pyrmont",
+        "building": "commercial",
+        "building:levels": "10",
+        "name": "Verizon Data Centre",
+        "source": "Bing",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1946381,
+          -33.8723378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/204158666",
+      "properties": {
+        "@id": "way/204158666",
+        "addr:housenumber": "4",
+        "addr:postcode": "3151",
+        "addr:state": "VIC",
+        "addr:street": "Wesley Court",
+        "addr:suburb": "Burwood East",
+        "building": "yes",
+        "name": "DXC Technology",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.165229,
+          -37.8573565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/221298216",
+      "properties": {
+        "@id": "way/221298216",
+        "addr:housename": "Pawsey Supercomputing Centre",
+        "addr:housenumber": "1",
+        "addr:street": "Bryce Avenue",
+        "building": "office",
+        "building:levels": "1",
+        "name": "Pawsey Supercomputing Centre",
+        "operator:wikidata": "Q1117048",
+        "phone": "+61 8 6436 8830",
+        "roof:levels": "0",
+        "short_name": "Pawsey",
+        "telecom": "data_center",
+        "website": "https://pawsey.org.au",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8836024,
+          -31.9926777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/238813286",
+      "properties": {
+        "@id": "way/238813286",
+        "addr:housenumber": "4",
+        "addr:postcode": "2127",
+        "addr:street": "Figtree Drive",
+        "addr:suburb": "Sydney Olympic Park",
+        "building": "commercial",
+        "building:levels": "2",
+        "name": "Fujitsu Homebush Data Centre",
+        "telecom": "data_center",
+        "website": "https://www.fujitsu.com/au/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.0716458,
+          -33.8498137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/245183722",
+      "properties": {
+        "@id": "way/245183722",
+        "addr:housenumber": "1",
+        "addr:postcode": "6155",
+        "addr:street": "Martin Place",
+        "addr:suburb": "Canning Vale",
+        "alt_name": "Pier Data Center",
+        "building": "yes",
+        "name": "Pier Data Centre",
+        "operator": "DC Alliance",
+        "short_name": "Pier DC",
+        "telecom": "data_center",
+        "website": "https://dcalliance.com.au/pierdc",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9161169,
+          -32.0594481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/254813394",
+      "properties": {
+        "@id": "way/254813394",
+        "addr:housenumber": "38",
+        "addr:street": "Vicars Street",
+        "building": "retail",
+        "building:levels": "2",
+        "operator": "Australian Data Centres",
+        "roof:levels": "0",
+        "telecom": "data_center",
+        "website": "https://www.ausdatacentre.com.au/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1462843,
+          -35.2112763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263915226",
+      "properties": {
+        "@id": "way/263915226",
+        "addr:housenumber": "20-38",
+        "addr:postcode": "3026",
+        "addr:state": "VIC",
+        "addr:street": "Leakes Road",
+        "addr:suburb": "Laverton North",
+        "landuse": "construction",
+        "name": "CDC Laverton",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "source": "bing",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7753871,
+          -37.8415726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/270554690",
+      "properties": {
+        "@id": "way/270554690",
+        "addr:housenumber": "190-198",
+        "addr:postcode": "3006",
+        "addr:state": "VIC",
+        "addr:street": "City Road",
+        "addr:suburb": "Southbank",
+        "alt_name": "Global Centre",
+        "building": "yes",
+        "height": "12",
+        "name": "Datacom Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9614806,
+          -37.8243495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/287001182",
+      "properties": {
+        "@id": "way/287001182",
+        "addr:housenumber": "5",
+        "addr:street": "Parkview Drive",
+        "building": "office",
+        "building:levels": "1",
+        "name": "DXN Data Centre",
+        "roof:levels": "0",
+        "roof:shape": "gabled_height_moved",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.07365,
+          -33.8452079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293589187",
+      "properties": {
+        "@id": "way/293589187",
+        "addr:housenumber": "6",
+        "addr:street": "Pearce Avenue",
+        "building": "data_center",
+        "name": "Intellicentre 4 Bunker",
+        "operator": "Macquarie Telecom Group",
+        "operator:wikidata": "Q137855944",
+        "ref": "IC4",
+        "source_ref": "http://airportbusinessparks.com.au/wp-content/uploads/2014/02/CA_FAI.pdf",
+        "telecom": "data_center",
+        "website": "https://macquariedatacentres.com/data-centres/canberra-ic4-data-centre/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.202111,
+          -35.3010537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/320330253",
+      "properties": {
+        "@id": "way/320330253",
+        "addr:housenumber": "4",
+        "addr:postcode": "2127",
+        "addr:state": "NSW",
+        "addr:street": "Holker Street",
+        "addr:suburb": "Newington",
+        "building": "yes",
+        "operator": "TPG Telecom Limited",
+        "source": "bing",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.057517,
+          -33.8327367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/333179191",
+      "properties": {
+        "@id": "way/333179191",
+        "addr:housenumber": "826-846",
+        "addr:postcode": "3207",
+        "addr:state": "VIC",
+        "addr:street": "Lorimer Street",
+        "addr:suburb": "Port Melbourne",
+        "building": "commercial",
+        "name": "NextDC M1 Melbourne Data Centre",
+        "old_name": "Equinix ME1/2",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "M1",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/melbourne-data-centres/m1-melbourne",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9322487,
+          -37.8226427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357088316",
+      "properties": {
+        "@id": "way/357088316",
+        "addr:housenumber": "5",
+        "addr:street": "Watts Place",
+        "building": "commercial",
+        "building:levels": "2",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8884691,
+          -31.9963103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/368744656",
+      "properties": {
+        "@id": "way/368744656",
+        "addr:housenumber": "188",
+        "addr:postcode": "3121",
+        "addr:street": "Burnley Street",
+        "addr:suburb": "Richmond",
+        "building": "yes",
+        "name": "AAPT Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0076399,
+          -37.8202296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/394251157",
+      "properties": {
+        "@id": "way/394251157",
+        "addr:housenumber": "4",
+        "addr:postcode": "2113",
+        "addr:state": "NSW",
+        "addr:street": "Eden Park Drive",
+        "addr:suburb": "Macquarie Park",
+        "building": "industrial",
+        "building:levels": "3",
+        "name": "NEXTDC - S1 Sydney",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "S1",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/sydney-data-centres/s1-sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1315062,
+          -33.7851829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/429540795",
+      "properties": {
+        "@id": "way/429540795",
+        "addr:housenumber": "23",
+        "addr:postcode": "7250",
+        "addr:state": "TAS",
+        "addr:street": "Killafaddy Road",
+        "addr:suburb": "St Leonards",
+        "building": "yes",
+        "name": "Firmus LST01",
+        "operator": "Firmus",
+        "ref": "LST01",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.1765428,
+          -41.4408249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/443593674",
+      "properties": {
+        "@id": "way/443593674",
+        "addr:housenumber": "639",
+        "addr:postcode": "2020",
+        "addr:street": "Gardeners Road",
+        "addr:suburb": "Mascot",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "Equinix International Business Exchange SY2 Data Center",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY2",
+        "telecom": "data_center",
+        "unit": "C",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1881024,
+          -33.9216349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646358",
+      "properties": {
+        "@id": "way/474646358",
+        "addr:housenumber": "376",
+        "addr:postcode": "3000",
+        "addr:street": "Flinders Street",
+        "addr:suburb": "Melbourne",
+        "alt_name": "AAPT Data Centre",
+        "building": "yes",
+        "name": "Powertel Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9615539,
+          -37.8188394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646359",
+      "properties": {
+        "@id": "way/474646359",
+        "addr:housenumber": "525",
+        "addr:postcode": "3000",
+        "addr:street": "Collins Street",
+        "addr:suburb": "Melbourne",
+        "alt_name": "RackCentral DC-2",
+        "building": "yes",
+        "building:colour": "blue",
+        "layer": "1",
+        "level": "M1",
+        "name": "Securiton Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9577666,
+          -37.8188755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646360",
+      "properties": {
+        "@id": "way/474646360",
+        "addr:housenumber": "221",
+        "addr:postcode": "3051",
+        "addr:street": "Dryburgh Street",
+        "addr:suburb": "North Melbourne",
+        "building": "yes",
+        "name": "TPG Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.943382,
+          -37.8011223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646361",
+      "properties": {
+        "@id": "way/474646361",
+        "addr:housenumber": "28",
+        "addr:postcode": "3132",
+        "addr:street": "Thornton Crescent",
+        "addr:suburb": "Mitcham",
+        "building": "yes",
+        "name": "Vocus DC-MEL04 Mitcham Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.1877346,
+          -37.8214323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646366",
+      "properties": {
+        "@id": "way/474646366",
+        "addr:housenumber": "3-5",
+        "addr:postcode": "3174",
+        "addr:street": "Summit Road",
+        "building": "yes",
+        "name": "Fujitsu Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.185516,
+          -37.9471874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646367",
+      "properties": {
+        "@id": "way/474646367",
+        "addr:housenumber": "3-5",
+        "addr:postcode": "3174",
+        "addr:street": "Summit Road",
+        "building": "yes",
+        "name": "Fujitsu Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.1857509,
+          -37.9476272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646386",
+      "properties": {
+        "@id": "way/474646386",
+        "addr:housenumber": "6-8",
+        "addr:postcode": "3137",
+        "addr:street": "Eastspur Court",
+        "addr:suburb": "Kilsyth South",
+        "addr:unit": "3",
+        "building": "yes",
+        "name": "Micron21 Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.3139847,
+          -37.8221059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474646387",
+      "properties": {
+        "@id": "way/474646387",
+        "addr:housenumber": "1822",
+        "addr:postcode": "3168",
+        "addr:street": "Dandenong Road",
+        "addr:suburb": "Clayton",
+        "building": "yes",
+        "name": "Telstra Clayton Data Centre",
+        "operator": "Telstra",
+        "operator:wikidata": "Q721162",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.1319386,
+          -37.9207554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805151",
+      "properties": {
+        "@id": "way/474805151",
+        "addr:housenumber": "639",
+        "addr:postcode": "2020",
+        "addr:street": "Gardeners Road",
+        "addr:suburb": "Mascot",
+        "addr:unit": "B",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Equinix International Business Exchange SY1 Data Center",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY1",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.188555,
+          -33.9207877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805152",
+      "properties": {
+        "@id": "way/474805152",
+        "addr:housenumber": "47",
+        "addr:postcode": "2015",
+        "addr:street": "Bourke Road",
+        "addr:suburb": "Alexandria",
+        "building": "yes",
+        "name": "Equinix International Business Exchange SY3 Data Center",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY3",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1927746,
+          -33.9116722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805153",
+      "properties": {
+        "@id": "way/474805153",
+        "addr:housenumber": "400",
+        "addr:postcode": "2007",
+        "addr:state": "NSW",
+        "addr:street": "Harris Street",
+        "addr:suburb": "Ultimo",
+        "building": "data_center",
+        "name": "DigiCo SYD1",
+        "operator": "DigiCo",
+        "ref": "SYD1",
+        "telecom": "data_center",
+        "website": "https://www.digi-co.com.au/location/sydney-syd1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.198056,
+          -33.8754397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805155",
+      "properties": {
+        "@id": "way/474805155",
+        "addr:housenumber": "6",
+        "addr:postcode": "2145",
+        "addr:state": "NSW",
+        "addr:street": "Bellevue Circuit",
+        "addr:suburb": "Pemulwuy",
+        "building": "yes",
+        "name": "Fujitsu Western Sydney Data Centre",
+        "operator": "Fujitsu",
+        "telecom": "data_center",
+        "website": "https://www.fujitsu.com/au/services/data-centres/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.9237804,
+          -33.8218527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805156",
+      "properties": {
+        "@id": "way/474805156",
+        "addr:floor": "11",
+        "addr:housenumber": "55",
+        "addr:postcode": "2000",
+        "addr:street": "Clarence Street",
+        "addr:suburb": "Sydney",
+        "alt_name": "AAPT Data Centre",
+        "name": "Powertel Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2044605,
+          -33.8649565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805163",
+      "properties": {
+        "@id": "way/474805163",
+        "addr:housenumber": "549",
+        "addr:postcode": "2007",
+        "addr:street": "Harris Street",
+        "addr:suburb": "Ultimo",
+        "building": "office",
+        "building:levels": "4",
+        "name": "Optus Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1987841,
+          -33.8787016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805164",
+      "properties": {
+        "@id": "way/474805164",
+        "addr:floor": "14",
+        "addr:housenumber": "201",
+        "addr:postcode": "2000",
+        "addr:street": "Kent Street",
+        "addr:suburb": "Sydney",
+        "name": "TPG Data Centre",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.203644,
+          -33.863694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474805165",
+      "properties": {
+        "@id": "way/474805165",
+        "addr:housenumber": "19-21",
+        "addr:postcode": "2100",
+        "addr:street": "Chard Road",
+        "addr:suburb": "Brookvale",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Southern Cross Cable Network Landing Station",
+        "operator": "Southern Cross Cable Network",
+        "ref": "BRO",
+        "source_ref": "https://www.southerncrosscables.com/asset/cms/Brochures/SX_POP_Backhaul_Brochure_Nov_2014.pdf",
+        "telecom": "data_center",
+        "website": "https://www.southerncrosscables.com/access-points/brookvale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2737297,
+          -33.7636552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/485850331",
+      "properties": {
+        "@id": "way/485850331",
+        "addr:housenumber": "98",
+        "addr:postcode": "3023",
+        "addr:state": "VIC",
+        "addr:street": "Radnor Drive",
+        "addr:suburb": "Deer Park",
+        "building": "industrial",
+        "operator": "Digital Realty",
+        "operator:wikidata": "Q5275969",
+        "ref": "MEL10",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.779304,
+          -37.7818615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/507122061",
+      "properties": {
+        "@id": "way/507122061",
+        "addr:housenumber": "522-578",
+        "addr:postcode": "3207",
+        "addr:state": "VIC",
+        "addr:street": "Lorimer Street",
+        "addr:suburb": "Port Melbourne",
+        "building": "yes",
+        "name": "Equinix ME1",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "phone": "+61 3 9676 3600",
+        "ref": "ME1",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9155076,
+          -37.8232082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/515421881",
+      "properties": {
+        "@id": "way/515421881",
+        "building": "warehouse",
+        "operator": "VicTrack",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8849052,
+          -37.8321117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/544451114",
+      "properties": {
+        "@id": "way/544451114",
+        "addr:housenumber": "23-27",
+        "addr:postcode": "5111",
+        "addr:state": "SA",
+        "addr:street": "Woomera Avenue",
+        "addr:suburb": "Edinburgh",
+        "building": "yes",
+        "name": "DigiCo ADL1",
+        "operator": "DigiCo",
+        "ref": "ADL1",
+        "telecom": "data_center",
+        "website": "https://www.digi-co.com.au/location/adelaide-adl1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6440232,
+          -34.7404086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/668458502",
+      "properties": {
+        "@id": "way/668458502",
+        "addr:housenumber": "101",
+        "addr:postcode": "6090",
+        "addr:state": "WA",
+        "addr:street": "Malaga Drive",
+        "addr:suburb": "Malaga",
+        "building": "commercial",
+        "name": "NextDC P1 Data Centre",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "P1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8959115,
+          -31.8644003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/688791288",
+      "properties": {
+        "@id": "node/688791288",
+        "name": "Telstra",
+        "operator": "Telstra",
+        "operator:wikidata": "Q721162",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8014135,
+          -32.0653605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/697882745",
+      "properties": {
+        "@id": "way/697882745",
+        "addr:housenumber": "200",
+        "addr:street": "Bourke Road",
+        "building": "yes",
+        "name": "Equinix SY4",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "phone": "+61 2 8337 2000",
+        "ref": "SY4",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1894392,
+          -33.9182984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/697885219",
+      "properties": {
+        "@id": "way/697885219",
+        "addr:housenumber": "42B",
+        "addr:postcode": "2567",
+        "addr:state": "NSW",
+        "addr:street": "Bluett Drive",
+        "addr:suburb": "Smeaton Grange",
+        "building": "yes",
+        "name": "AWS Asia Pacific (Sydney) Region Data Centre",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "source_ref": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PPS-2017SSW055!20190615T001235.892%20GMT",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7681176,
+          -34.0371555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/697885424",
+      "properties": {
+        "@id": "way/697885424",
+        "building": "data_center",
+        "name": "Australian Liquidity Centre",
+        "operator": "Australian Securities Exchange",
+        "operator:wikidata": "Q732670",
+        "short_name": "ALC",
+        "telecom": "data_center",
+        "website": "https://www.asx.com.au/alc",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1863542,
+          -33.8199763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/698056398",
+      "properties": {
+        "@id": "way/698056398",
+        "building": "yes",
+        "operator": "AirTrunk",
+        "ref": "MEL1",
+        "telecom": "data_center",
+        "website": "https://airtrunk.com/location/mel1-melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7737128,
+          -37.8000016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/698059695",
+      "properties": {
+        "@id": "way/698059695",
+        "addr:housenumber": "35",
+        "addr:postcode": "2148",
+        "addr:state": "NSW",
+        "addr:street": "Huntingwood Drive",
+        "addr:suburb": "Huntingwood",
+        "building": "data_center",
+        "name": "AirTrunk SYD1 Sydney West",
+        "operator": "AirTrunk",
+        "ref": "SYD1",
+        "telecom": "data_center",
+        "website": "https://www.airtrunk.com/location/syd1-sydney-west/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8818983,
+          -33.7994814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/713653952",
+      "properties": {
+        "@id": "way/713653952",
+        "industrial": "telecommunication",
+        "landuse": "industrial",
+        "man_made": "works",
+        "name": "Digital Realty",
+        "operator": "Digital Realty",
+        "operator:wikidata": "Q5275969",
+        "telecom": "data_center",
+        "website": "https://www.digitalrealty.com/data-centers/asia-pacific/melbourne/mel11",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7785758,
+          -37.78173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/727001317",
+      "properties": {
+        "@id": "way/727001317",
+        "building": "industrial",
+        "name": "Equinix SY9x",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY9x",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy9x",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.0347145,
+          -33.8235519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/750706229",
+      "properties": {
+        "@id": "way/750706229",
+        "addr:housenumber": "6-8",
+        "addr:postcode": "2113",
+        "addr:state": "NSW",
+        "addr:street": "Giffnock Avenue",
+        "addr:suburb": "Macquarie Park",
+        "building": "data_center",
+        "check_date": "2025-04",
+        "height": "42.5",
+        "name": "NEXTDC - S2 Sydney",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "S2",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/sydney-data-centres/s2-sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1252756,
+          -33.7851676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/803869403",
+      "properties": {
+        "@id": "way/803869403",
+        "addr:housenumber": "17",
+        "addr:postcode": "2766",
+        "addr:state": "NSW",
+        "addr:street": "Roberts Road",
+        "addr:suburb": "Eastern Creek",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC1",
+        "operator": "Canberra Data Centres",
+        "ref": "EC1",
+        "telecom": "data_center",
+        "website": "https://cdcdatacentres.com.au/eastern-creek-campus/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8394749,
+          -33.8180014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/812825291",
+      "properties": {
+        "@id": "way/812825291",
+        "addr:housenumber": "105",
+        "addr:state": "WA",
+        "addr:street": "Lord Street",
+        "addr:suburb": "Perth",
+        "building": "data_center",
+        "building:levels": "10",
+        "building:material": "concrete",
+        "height": "54",
+        "name": "NextDC P2 Perth Data Centre",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "P2",
+        "roof:levels": "1",
+        "roof:shape": "flat",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/perth-data-centres/p2-perth",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8682309,
+          -31.9501653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/812989671",
+      "properties": {
+        "@id": "way/812989671",
+        "building": "data_center",
+        "name": "DigiCo ADL2",
+        "operator": "DigiCo",
+        "ref": "ADL2",
+        "telecom": "data_center",
+        "website": "https://www.digi-co.com.au/location/adelaide-adl2/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.608342,
+          -34.9684774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/889434872",
+      "properties": {
+        "@id": "way/889434872",
+        "addr:housenumber": "3",
+        "addr:postcode": "2064",
+        "addr:state": "NSW",
+        "addr:street": "Broadcast Way",
+        "addr:suburb": "Artarmon",
+        "building": "industrial",
+        "name": "NEXTDC - S6 Sydney",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "S6",
+        "start_date": "2024",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/sydney-data-centres/s6-sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1860083,
+          -33.8194854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891768315",
+      "properties": {
+        "@id": "way/891768315",
+        "branch": "St Leonards",
+        "building": "data_center",
+        "name": "Telstra Data Centre",
+        "operator": "Telstra",
+        "operator:wikidata": "Q721162",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1913035,
+          -33.8187805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/908492330",
+      "properties": {
+        "@id": "way/908492330",
+        "addr:housenumber": "44-46",
+        "addr:postcode": "4558",
+        "addr:state": "QLD",
+        "addr:street": "Maud Street",
+        "addr:suburb": "Maroochydore",
+        "building": "data_center",
+        "name": "SC1 Sunshine Coast Data Centre",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "SC1",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/sunshine-coast-data-centres/sc1-sunshine-coast",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.09285,
+          -26.6597018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/921646702",
+      "properties": {
+        "@id": "way/921646702",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1924911,
+          -33.8140396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/966897260",
+      "properties": {
+        "@id": "way/966897260",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC3",
+        "operator": "Canberra Data Centres",
+        "ref": "EC3",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8382964,
+          -33.8177453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/967421070",
+      "properties": {
+        "@id": "way/967421070",
+        "addr:housenumber": "20",
+        "addr:street": "Hewitt Way",
+        "building": "yes",
+        "name": "ANZ Data Centre",
+        "operator": "ANZ",
+        "source_ref": "https://www.lciconsultants.com.au/portfolio/anz-data-centre-tullamarine/",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8771924,
+          -37.6881209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/967421075",
+      "properties": {
+        "@id": "way/967421075",
+        "addr:housenumber": "20",
+        "addr:street": "Hewitt Way",
+        "building": "yes",
+        "name": "ANZ Data Centre",
+        "operator": "ANZ",
+        "source_ref": "https://www.lciconsultants.com.au/portfolio/anz-data-centre-tullamarine/",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8774459,
+          -37.687589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/971044866",
+      "properties": {
+        "@id": "way/971044866",
+        "addr:housenumber": "2",
+        "addr:street": "Leonora Street",
+        "building": "yes",
+        "name": "Fyshwick 1",
+        "operator": "Canberra Data Centres",
+        "ref": "F1",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/fyshwick-campus-one/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1822304,
+          -35.3375432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/971044867",
+      "properties": {
+        "@id": "way/971044867",
+        "addr:housenumber": "11",
+        "addr:street": "Tom Price Street",
+        "building": "yes",
+        "name": "Fyshwick 2",
+        "operator": "Canberra Data Centres",
+        "ref": "F2",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/fyshwick-campus-one/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1831069,
+          -35.3380346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977464240",
+      "properties": {
+        "@id": "way/977464240",
+        "addr:housenumber": "1",
+        "addr:postcode": "2766",
+        "addr:state": "NSW",
+        "addr:street": "William Dean Street",
+        "addr:suburb": "Eastern Creek",
+        "building": "data_center",
+        "name": "AWS Asia Pacific (Sydney) Region Data Centre",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "ref": "SYD051",
+        "source_ref": "https://www.scee.com.au/projects/rudata-syd053-data-centre/",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8694773,
+          -33.794742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977470046",
+      "properties": {
+        "@id": "way/977470046",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC5",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "EC5",
+        "telecom": "data_center",
+        "website": "https://cdcdatacentres.com.au/eastern-creek-campus/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8367071,
+          -33.8182935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977470047",
+      "properties": {
+        "@id": "way/977470047",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC4",
+        "operator": "Canberra Data Centres",
+        "ref": "EC4",
+        "telecom": "data_center",
+        "website": "https://cdcdatacentres.com.au/eastern-creek-campus/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8375899,
+          -33.8186753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977470049",
+      "properties": {
+        "@id": "way/977470049",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC2",
+        "operator": "Canberra Data Centres",
+        "ref": "EC2",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8399721,
+          -33.8183212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977470051",
+      "properties": {
+        "@id": "way/977470051",
+        "addr:housenumber": "90",
+        "addr:postcode": "2766",
+        "addr:state": "NSW",
+        "addr:street": "Peter Brock Drive",
+        "addr:suburb": "Eastern Creek",
+        "building": "industrial",
+        "name": "Sydney 01",
+        "operator": "DCI Data Centers",
+        "telecom": "data_center",
+        "website": "https://dcidatacenters.com/locations/sydney-01/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8865136,
+          -33.8049868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/981505633",
+      "properties": {
+        "@id": "way/981505633",
+        "addr:housenumber": "1-12",
+        "addr:postcode": "2759",
+        "addr:state": "NSW",
+        "addr:street": "Templar Road",
+        "addr:suburb": "Erskine Park",
+        "building": "yes",
+        "name": "Digital Erskine Park 1",
+        "operator": "Digital Realty",
+        "operator:wikidata": "Q5275969",
+        "operator:wikipedia": "en:Digital Realty",
+        "telecom": "data_center",
+        "website": "https://www.digitalrealty.com/data-centers/sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7958524,
+          -33.8162384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/981505634",
+      "properties": {
+        "@id": "way/981505634",
+        "addr:housenumber": "13-23",
+        "addr:postcode": "2759",
+        "addr:state": "NSW",
+        "addr:street": "Templar Road",
+        "addr:suburb": "Erskine Park",
+        "building": "yes",
+        "name": "Digital Erskine Park 2",
+        "operator": "Digital Realty",
+        "operator:wikidata": "Q5275969",
+        "operator:wikipedia": "en:Digital Realty",
+        "telecom": "data_center",
+        "website": "https://www.digitalrealty.com/data-centers/sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7954401,
+          -33.8172314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/986296358",
+      "properties": {
+        "@id": "way/986296358",
+        "addr:housenumber": "33",
+        "addr:postcode": "6008",
+        "addr:state": "WA",
+        "addr:street": "Lemnos Street",
+        "addr:suburb": "Shenton Park",
+        "building": "yes",
+        "name": "Equinix PE2",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "PE2",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7980206,
+          -31.9559388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995740426",
+      "properties": {
+        "@id": "way/995740426",
+        "addr:housenumber": "2",
+        "addr:postcode": "3026",
+        "addr:state": "VIC",
+        "addr:street": "Davis Court",
+        "addr:suburb": "Derrimut",
+        "building": "yes",
+        "name": "Equinix ME4",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "ME4",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7863614,
+          -37.7884815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995740427",
+      "properties": {
+        "@id": "way/995740427",
+        "addr:housenumber": "2",
+        "addr:postcode": "3026",
+        "addr:state": "VIC",
+        "addr:street": "Davis Court",
+        "addr:suburb": "Derrimut",
+        "building": "yes",
+        "name": "Equinix ME4",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "ME4",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7851456,
+          -37.7882833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1002893123",
+      "properties": {
+        "@id": "way/1002893123",
+        "building": "commercial",
+        "name": "AirTrunk Sydney North",
+        "operator": "AirTrunk",
+        "ref": "SYD2",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1447339,
+          -33.8077535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1010496550",
+      "properties": {
+        "@id": "way/1010496550",
+        "addr:housenumber": "5",
+        "addr:street": "Tralee Street",
+        "building": "yes",
+        "name": "Hume 4",
+        "operator": "Canberra Data Centres",
+        "ref": "H4",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/hume-campus-two/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1637873,
+          -35.3959276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1010500713",
+      "properties": {
+        "@id": "way/1010500713",
+        "addr:housenumber": "56",
+        "addr:postcode": "2620",
+        "addr:state": "ACT",
+        "addr:street": "Sheppard Street",
+        "addr:suburb": "Hume",
+        "building": "yes",
+        "email": "contact@cdc.com",
+        "name": "CDC Hume Datacentre 3",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "H3",
+        "telecom": "data_center",
+        "website": "https://cdc.com/locations/canberra/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1684523,
+          -35.3893123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1010500714",
+      "properties": {
+        "@id": "way/1010500714",
+        "addr:housenumber": "54",
+        "addr:postcode": "2620",
+        "addr:state": "ACT",
+        "addr:street": "Sheppard Street",
+        "addr:suburb": "Hume",
+        "building": "yes",
+        "email": "contact@cdc.com",
+        "name": "CDC Hume Datacentre 1",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "H1",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/hume-campus-one/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1676037,
+          -35.3886551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1057170798",
+      "properties": {
+        "@id": "way/1057170798",
+        "addr:housenumber": "12",
+        "addr:street": "Brookhollow Avenue",
+        "building": "yes",
+        "name": "Vocus Sydney SYD02",
+        "operator": "Vocus",
+        "ref": "SYD02",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.9698645,
+          -33.7337036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498364",
+      "properties": {
+        "@id": "way/1060498364",
+        "addr:housenumber": "6",
+        "addr:street": "Pearce Avenue",
+        "building": "data_center",
+        "name": "Intellicentre 5 Bunker",
+        "operator": "Macquarie Telecom Group",
+        "operator:wikidata": "Q137855944",
+        "ref": "IC5",
+        "telecom": "data_center",
+        "website": "https://macquariedatacentres.com/data-centres/canberra-ic5-data-centre/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.20151,
+          -35.3014584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498365",
+      "properties": {
+        "@id": "way/1060498365",
+        "addr:housenumber": "5",
+        "addr:street": "Tralee Street",
+        "building": "yes",
+        "name": "Hume 5",
+        "operator": "Canberra Data Centres",
+        "ref": "H5",
+        "telecom": "data_center",
+        "website": "https://cdcdc.com.au/hume-campus-two/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1622268,
+          -35.3953637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498369",
+      "properties": {
+        "@id": "way/1060498369",
+        "addr:housenumber": "105",
+        "addr:street": "Gladstone Street",
+        "building": "yes",
+        "operator": "Verizon",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1805413,
+          -35.3213693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498370",
+      "properties": {
+        "@id": "way/1060498370",
+        "addr:housenumber": "51",
+        "addr:street": "Dacre Street",
+        "building": "commercial",
+        "building:levels": "2",
+        "name": "Equinix CA1",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "CA1",
+        "roof:levels": "1",
+        "roof:shape": "flat",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/canberra-data-centers/ca1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1347219,
+          -35.2079653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498371",
+      "properties": {
+        "@id": "way/1060498371",
+        "building": "yes",
+        "operator": "Department of Defence",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1968131,
+          -35.3507936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1060498373",
+      "properties": {
+        "@id": "way/1060498373",
+        "addr:housenumber": "470",
+        "addr:street": "Northbourne Avenue",
+        "building": "yes",
+        "name": "TransACT Telehouse",
+        "operator": "TransACT",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.1341685,
+          -35.2515772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1106552046",
+      "properties": {
+        "@id": "way/1106552046",
+        "building": "yes",
+        "name": "Telstra",
+        "operator": "Telstra",
+        "operator:wikidata": "Q721162",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7948842,
+          -33.8308893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1112422574",
+      "properties": {
+        "@id": "way/1112422574",
+        "addr:housenumber": "42A",
+        "addr:postcode": "2567",
+        "addr:state": "NSW",
+        "addr:street": "Bluett Drive",
+        "addr:suburb": "Smeaton Grange",
+        "building": "yes",
+        "name": "AWS Asia Pacific (Sydney) Region Data Centre",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "ref": "SYD052",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7660159,
+          -34.0356869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1133447252",
+      "properties": {
+        "@id": "way/1133447252",
+        "addr:housenumber": "104",
+        "addr:postcode": "7009",
+        "addr:state": "TAS",
+        "addr:street": "Gormanston Road",
+        "addr:suburb": "Moonah",
+        "building": "yes",
+        "name": "42-24 Derwent Park",
+        "operator": "42 - 24 Pty Ltd",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.2971197,
+          -42.8392432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1150357328",
+      "properties": {
+        "@id": "way/1150357328",
+        "addr:housenumber": "136",
+        "addr:postcode": "2650",
+        "addr:state": "NSW",
+        "addr:street": "Urana Street",
+        "addr:suburb": "Turvey Park",
+        "building": "yes",
+        "name": "LEDC - WGA1 - Wagga Wagga",
+        "operator": "Leading Edge Data Centres",
+        "ref": "WGA1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.348911,
+          -35.126104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1169822845",
+      "properties": {
+        "@id": "way/1169822845",
+        "addr:housenumber": "75",
+        "addr:postcode": "3043",
+        "addr:state": "VIC",
+        "addr:street": "Sharps Road",
+        "addr:suburb": "Tullamarine",
+        "building": "yes",
+        "name": "M2 Melbourne Data Centre",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "M2",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/melbourne-data-centres/m2-melbourne",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8756897,
+          -37.7088849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1206579186",
+      "properties": {
+        "@id": "way/1206579186",
+        "addr:housenumber": "522-578",
+        "addr:postcode": "3207",
+        "addr:state": "VIC",
+        "addr:street": "Lorimer Street",
+        "addr:suburb": "Port Melbourne",
+        "building": "yes",
+        "name": "Equinix ME2",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "phone": "+61 3 9676 3600",
+        "ref": "ME2",
+        "source": "Vicmap Address",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9152909,
+          -37.8222021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1210163349",
+      "properties": {
+        "@id": "way/1210163349",
+        "addr:housenumber": "200",
+        "addr:street": "Bourke Road",
+        "addr:unit": "B",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Equinix SY5",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY5",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1899815,
+          -33.9193297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225879499",
+      "properties": {
+        "@id": "way/1225879499",
+        "addr:housenumber": "2",
+        "addr:postcode": "2064",
+        "addr:state": "NSW",
+        "addr:street": "Broadcast Way",
+        "addr:suburb": "Artarmon",
+        "building": "industrial",
+        "building:roof": "flat",
+        "name": "NEXTDC - S3 Sydney",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "S3",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/sydney-data-centres/s3-sydney",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1845739,
+          -33.8191099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1248945224",
+      "properties": {
+        "@id": "way/1248945224",
+        "addr:housenumber": "140-148",
+        "addr:postcode": "2340",
+        "addr:state": "NSW",
+        "addr:street": "Johnston Street",
+        "addr:suburb": "North Tamworth",
+        "building": "yes",
+        "name": "LEDC - TMW1 - Tamworth",
+        "operator": "Leading Edge Data Centre",
+        "ref": "TMW1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.9215972,
+          -31.0742067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1262899342",
+      "properties": {
+        "@id": "way/1262899342",
+        "addr:housenumber": "125-129",
+        "addr:postcode": "4814",
+        "addr:state": "QLD",
+        "addr:street": "Dalrymple Road",
+        "addr:suburb": "Garbutt",
+        "building": "yes",
+        "name": "DigiCo TSV1",
+        "operator": "DigiCo",
+        "ref": "TSV1",
+        "telecom": "data_center",
+        "website": "https://www.digi-co.com.au/location/townsville-tsv1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.77155,
+          -19.2713616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1293830519",
+      "properties": {
+        "@id": "way/1293830519",
+        "addr:housenumber": "283",
+        "addr:postcode": "3029",
+        "addr:state": "VIC",
+        "addr:street": "Woods Road",
+        "addr:suburb": "Truganina",
+        "building": "yes",
+        "name": "Microsoft MEL11",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "MEL11",
+        "telecom": "data_center",
+        "website": "https://local.microsoft.com/blog/woods-road-datacentre-construction-overview/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7224744,
+          -37.8093198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298277645",
+      "properties": {
+        "@id": "way/1298277645",
+        "building": "yes",
+        "name": "Microsoft SYD05 Data Centre",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "SYD05",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7729451,
+          -33.8360868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298277671",
+      "properties": {
+        "@id": "way/1298277671",
+        "addr:housenumber": "10",
+        "addr:postcode": "2766",
+        "addr:state": "NSW",
+        "addr:street": "Eastern Creek Drive",
+        "addr:suburb": "Eastern Creek",
+        "building": "yes",
+        "name": "AWS Asia Pacific (Sydney) Region Data Centre",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "ref": "SYD055",
+        "source_ref": "https://www.blacktown.nsw.gov.au/files/assets/public/public-exhibitions/spp-19-00013/civil-engineering-plans-10-eastern-creek-drive-eastern-creek-binder.pdf",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8390354,
+          -33.8095108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298979734",
+      "properties": {
+        "@id": "way/1298979734",
+        "addr:housenumber": "1",
+        "addr:postcode": "2766",
+        "addr:state": "NSW",
+        "addr:street": "William Dean Street",
+        "addr:suburb": "Eastern Creek",
+        "building": "data_center",
+        "name": "AWS Asia Pacific (Sydney) Region Data Centre",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "ref": "SYD053",
+        "source_ref": "https://www.scee.com.au/projects/rudata-syd053-data-centre/",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8702827,
+          -33.7951954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298979786",
+      "properties": {
+        "@id": "way/1298979786",
+        "addr:housenumber": "8",
+        "addr:postcode": "2113",
+        "addr:state": "NSW",
+        "addr:street": "Murrell Street",
+        "addr:suburb": "Macquarie Park",
+        "building": "data_center",
+        "height": "39",
+        "operator:wikidata": "Q456157",
+        "owner": "Stockland",
+        "source_ref": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10467%2120201113T032926.702%20GMT;https://www.stockland.com.au/~/media/leasing/logistic-and-business-parks/nsw/m-park/construction-community-documents/20092",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1260236,
+          -33.7799221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298979787",
+      "properties": {
+        "@id": "way/1298979787",
+        "addr:housenumber": "17-23",
+        "addr:postcode": "2113",
+        "addr:state": "NSW",
+        "addr:street": "Talavera Road",
+        "addr:suburb": "Macquarie Park",
+        "building": "data_center",
+        "name": "Intellicentre 2",
+        "operator": "Macquarie Data Centres",
+        "operator:wikidata": "Q137855944",
+        "ref": "IC2",
+        "source_ref": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-24299707%2120210715T232035.746%20GMT",
+        "telecom": "data_center",
+        "website": "https://macquariedatacentres.com/data-centres/sydney/macquarie-park-campus/ic2/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1276705,
+          -33.7807313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298979789",
+      "properties": {
+        "@id": "way/1298979789",
+        "addr:housenumber": "17-23",
+        "addr:postcode": "2113",
+        "addr:state": "NSW",
+        "addr:street": "Talavera Road",
+        "addr:suburb": "Macquarie Park",
+        "building": "data_center",
+        "name": "Intellicentre 3 East",
+        "operator": "Macquarie Data Centres",
+        "operator:wikidata": "Q137855944",
+        "ref": "IC3E",
+        "source_ref": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-24299707%2120210715T232035.746%20GMT",
+        "telecom": "data_center",
+        "website": "https://macquariedatacentres.com/data-centres/sydney/macquarie-park-campus/ic3-east/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1272414,
+          -33.7812694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1299071579",
+      "properties": {
+        "@id": "way/1299071579",
+        "addr:housenumber": "20-28",
+        "addr:postcode": "3013",
+        "addr:state": "VIC",
+        "addr:street": "Cawley Road",
+        "addr:suburb": "Yarraville",
+        "building": "yes",
+        "name": "Microsoft MEL04",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "MEL04",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8588443,
+          -37.8224534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1299071583",
+      "properties": {
+        "@id": "way/1299071583",
+        "addr:housenumber": "20",
+        "addr:street": "Hewitt Way",
+        "building": "yes",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8777337,
+          -37.6873789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1299071653",
+      "properties": {
+        "@id": "way/1299071653",
+        "building": "yes",
+        "operator": "AirTrunk",
+        "ref": "MEL1",
+        "telecom": "data_center",
+        "website": "https://airtrunk.com/location/mel1-melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7735917,
+          -37.8009939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1299071655",
+      "properties": {
+        "@id": "way/1299071655",
+        "building": "yes",
+        "operator": "AirTrunk",
+        "ref": "MEL1",
+        "telecom": "data_center",
+        "website": "https://airtrunk.com/location/mel1-melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7719384,
+          -37.8004114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1299071698",
+      "properties": {
+        "@id": "way/1299071698",
+        "addr:housenumber": "22-36",
+        "addr:postcode": "3003",
+        "addr:state": "VIC",
+        "addr:street": "Walsh Street",
+        "addr:suburb": "West Melbourne",
+        "building": "yes",
+        "name": "Equinix ME5",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "ME5",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com.au/data-centers/asia-pacific-colocation/australia-colocation/melbourne-data-centers/me5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9533623,
+          -37.807979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1303950840",
+      "properties": {
+        "@id": "way/1303950840",
+        "addr:housenumber": "25",
+        "addr:postcode": "3012",
+        "addr:state": "VIC",
+        "addr:street": "Indwe Street",
+        "addr:suburb": "West Footscray",
+        "building": "data_center",
+        "name": "NEXTDC M3 Melbourne Data Centre",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "ref": "M3",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/melbourne-data-centres/m3-melbourne",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8656185,
+          -37.8047815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1307941180",
+      "properties": {
+        "@id": "way/1307941180",
+        "addr:housenumber": "2",
+        "addr:postcode": "0800",
+        "addr:state": "NT",
+        "addr:street": "Harvey Street",
+        "building": "yes",
+        "name": "NEXTDC Darwin D1",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "telecom": "data_center",
+        "website": "https://www.nextdc.com/data-centres/darwin-data-centres",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.8439694,
+          -12.4562804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341415586",
+      "properties": {
+        "@id": "way/1341415586",
+        "addr:housenumber": "70-90",
+        "addr:street": "Garden Drive",
+        "building": "yes",
+        "name": "Microsoft MEL07",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "MEL07",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8749204,
+          -37.6855471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1431195819",
+      "properties": {
+        "@id": "way/1431195819",
+        "addr:housenumber": "399",
+        "addr:postcode": "3029",
+        "addr:state": "VIC",
+        "addr:street": "Palmers Road",
+        "addr:suburb": "Truganina",
+        "building": "yes",
+        "name": "Stack Infrastructure MEL01A",
+        "operator": "Stack Infrastructure",
+        "operator:wikidata": "Q115477173",
+        "ref": "MEL01A",
+        "telecom": "data_center",
+        "website": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel01/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7476422,
+          -37.8199598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1431195822",
+      "properties": {
+        "@id": "way/1431195822",
+        "addr:housenumber": "16-22",
+        "addr:street": "Delivery Drive",
+        "building": "yes",
+        "name": "Amazon Web Services",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7557111,
+          -37.8382082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1431195848",
+      "properties": {
+        "@id": "way/1431195848",
+        "addr:housenumber": "385-397",
+        "addr:postcode": "3012",
+        "addr:state": "VIC",
+        "addr:street": "Francis Street",
+        "addr:suburb": "Brooklyn",
+        "building": "yes",
+        "name": "Microsoft MEL05",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "MEL05",
+        "source_ref": "https://www.kapitolgroup.com.au/our-projects/industrial/yarraville-data-centre-melbourne-2;https://hbcc.greenlightopm.com/public/detail/12250723i9OwsWHkR",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8574286,
+          -37.8213364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441542602",
+      "properties": {
+        "@id": "way/1441542602",
+        "addr:housenumber": "30",
+        "addr:postcode": "2577",
+        "addr:state": "NSW",
+        "addr:street": "Douglas Road",
+        "addr:suburb": "Moss Vale",
+        "building": "data_center",
+        "name": "Southern Highlands Data Campus",
+        "operator": "Cloud Carrier",
+        "ref": "DB1",
+        "telecom": "data_center",
+        "website": "https://cloudcarrier.com/db1/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.3697336,
+          -34.5153977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441543300",
+      "properties": {
+        "@id": "way/1441543300",
+        "addr:housenumber": "8",
+        "addr:postcode": "2526",
+        "addr:state": "NSW",
+        "addr:street": "Lathe Place",
+        "addr:suburb": "Unanderra",
+        "building": "yes",
+        "name": "Equinix SY7 - Sydney",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY7",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8569298,
+          -34.4635178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441547266",
+      "properties": {
+        "@id": "way/1441547266",
+        "addr:housenumber": "17",
+        "addr:postcode": "2640",
+        "addr:state": "NSW",
+        "addr:street": "Avalon Street",
+        "addr:suburb": "East Albury",
+        "building": "yes",
+        "name": "LEDC - ABX1 - Albury",
+        "operator": "Leading Edge Data Centres",
+        "ref": "ABX1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.9552152,
+          -36.0712585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441548716",
+      "properties": {
+        "@id": "way/1441548716",
+        "addr:housenumber": "1A",
+        "addr:postcode": "2304",
+        "addr:state": "NSW",
+        "addr:street": "McIntosh Drive",
+        "addr:suburb": "Mayfield West",
+        "building": "yes",
+        "name": "LEDC - NTL1 - Newcastle",
+        "operator": "Leading Edge Data Centres",
+        "ref": "NTL1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.7305951,
+          -32.8832252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441548719",
+      "properties": {
+        "@id": "way/1441548719",
+        "addr:housenumber": "15",
+        "addr:postcode": "2830",
+        "addr:state": "NSW",
+        "addr:street": "Jannali Road",
+        "addr:suburb": "Dubbo",
+        "building": "yes",
+        "name": "LEDC - DBO1 - Dubbo",
+        "operator": "Leading Edge Data Centres",
+        "ref": "DBO1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.5814901,
+          -32.2410708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441548723",
+      "properties": {
+        "@id": "way/1441548723",
+        "addr:housenumber": "11",
+        "addr:postcode": "2450",
+        "addr:state": "NSW",
+        "addr:street": "Enterprise Drive",
+        "addr:suburb": "Coffs Harbour",
+        "building": "yes",
+        "name": "LEDC - CFS1 - Coffs Harbour",
+        "operator": "Leading Edge Data Centres",
+        "ref": "CFS1",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.117028,
+          -30.3144026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1443131904",
+      "properties": {
+        "@id": "way/1443131904",
+        "addr:housenumber": "33",
+        "addr:street": "Baines Crescent",
+        "building": "yes",
+        "name": "Torquay Cable Landing Station",
+        "operator": "SUBCO Pty Ltd",
+        "ref": "Torquay CLS",
+        "telecom": "data_center",
+        "telecom:medium": "fibre",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.3128681,
+          -38.3274404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1459752828",
+      "properties": {
+        "@id": "way/1459752828",
+        "building": "construction",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8385913,
+          -33.8108934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1467185863",
+      "properties": {
+        "@id": "way/1467185863",
+        "name": "Equinix SY6",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY6",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy6",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.053293,
+          -33.8366643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1479628967",
+      "properties": {
+        "@id": "way/1479628967",
+        "building": "yes",
+        "name": "CDC Eastern Creek Campus EC6",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "EC6",
+        "telecom": "data_center",
+        "website": "https://cdcdatacentres.com.au/eastern-creek-campus/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8375137,
+          -33.8173333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1479632522",
+      "properties": {
+        "@id": "way/1479632522",
+        "building": "yes",
+        "name": "Microsoft SYD06 Data Centre",
+        "operator": "Microsoft",
+        "operator:wikidata": "Q2283",
+        "ref": "SYD06",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7755689,
+          -33.8362784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1491388085",
+      "properties": {
+        "@id": "way/1491388085",
+        "addr:housenumber": "598B",
+        "addr:postcode": "3012",
+        "addr:state": "VIC",
+        "addr:street": "Geelong Road",
+        "addr:suburb": "Brooklyn",
+        "building": "yes",
+        "name": "BK2",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "BK2",
+        "telecom": "data_center",
+        "website": "https://cdc.com/locations/melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8445108,
+          -37.816385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1491388086",
+      "properties": {
+        "@id": "way/1491388086",
+        "addr:housenumber": "598B",
+        "addr:postcode": "3012",
+        "addr:state": "VIC",
+        "addr:street": "Geelong Road",
+        "addr:suburb": "Brooklyn",
+        "building": "yes",
+        "name": "BK1",
+        "operator": "CDC",
+        "operator:wikidata": "Q136333394",
+        "ref": "BK1",
+        "telecom": "data_center",
+        "website": "https://cdc.com/locations/melbourne/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8445767,
+          -37.8172639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1491427496",
+      "properties": {
+        "@id": "way/1491427496",
+        "addr:housenumber": "399",
+        "addr:postcode": "3029",
+        "addr:state": "VIC",
+        "addr:street": "Palmers Road",
+        "addr:suburb": "Truganina",
+        "building": "yes",
+        "name": "Stack Infrastructure MEL01B",
+        "operator": "Stack Infrastructure",
+        "operator:wikidata": "Q115477173",
+        "ref": "MEL01B",
+        "telecom": "data_center",
+        "website": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel01/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7475908,
+          -37.8204147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544372402",
+      "properties": {
+        "@id": "way/1544372402",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Equinix SY5b",
+        "operator": "Equinix",
+        "operator:wikidata": "Q851641",
+        "ref": "SY5",
+        "telecom": "data_center",
+        "website": "https://www.equinix.com/data-centers/asia-pacific-colocation/australia-colocation/sydney-data-centers/sy5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1898255,
+          -33.9201413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547603657",
+      "properties": {
+        "@id": "way/1547603657",
+        "addr:housenumber": "369",
+        "addr:postcode": "3029",
+        "addr:state": "VIC",
+        "addr:street": "Palmers Road",
+        "addr:suburb": "Truganina",
+        "building": "yes",
+        "name": "Stack Infrastructure MEL01C",
+        "operator": "Stack Infrastructure",
+        "operator:wikidata": "Q115477173",
+        "ref": "MEL01C",
+        "telecom": "data_center",
+        "website": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel01/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7474346,
+          -37.8213097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547603658",
+      "properties": {
+        "@id": "way/1547603658",
+        "addr:housenumber": "369",
+        "addr:postcode": "3029",
+        "addr:state": "VIC",
+        "addr:street": "Palmers Road",
+        "addr:suburb": "Truganina",
+        "building": "yes",
+        "name": "Stack Infrastructure MEL01D",
+        "operator": "Stack Infrastructure",
+        "operator:wikidata": "Q115477173",
+        "ref": "MEL01D",
+        "telecom": "data_center",
+        "website": "https://www.stackinfra.com/locations/asia-pacific/melbourne/mel01/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7473789,
+          -37.8217683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547605821",
+      "properties": {
+        "@id": "way/1547605821",
+        "addr:housenumber": "5",
+        "addr:postcode": "3338",
+        "addr:state": "VIC",
+        "addr:street": "Shakamaker Drive",
+        "addr:suburb": "Cobblebank",
+        "building": "yes",
+        "name": "Amazon Web Services",
+        "operator": "Amazon Web Services",
+        "operator:short": "AWS",
+        "operator:wikidata": "Q456157",
+        "telecom": "data_center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.5998685,
+          -37.7013994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1563128695",
+      "properties": {
+        "@id": "way/1563128695",
+        "addr:housenumber": "51",
+        "addr:postcode": "2148",
+        "addr:state": "NSW",
+        "addr:street": "Huntingwood Drive",
+        "addr:suburb": "Huntingwood",
+        "building": "data_center",
+        "name": "AirTrunk SYD3 Sydney West",
+        "operator": "AirTrunk",
+        "ref": "SYD3",
+        "telecom": "data_center",
+        "website": "https://airtrunk.com/location/syd3-sydney-west/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8755219,
+          -33.7977968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1563128702",
+      "properties": {
+        "@id": "way/1563128702",
+        "addr:housenumber": "35",
+        "addr:postcode": "2148",
+        "addr:state": "NSW",
+        "addr:street": "Huntingwood Drive",
+        "addr:suburb": "Huntingwood",
+        "building": "data_center",
+        "name": "AirTrunk SYD1 Sydney West",
+        "operator": "AirTrunk",
+        "ref": "SYD1",
+        "telecom": "data_center",
+        "website": "https://www.airtrunk.com/location/syd1-sydney-west/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8808019,
+          -33.8004491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686763486",
+      "properties": {
+        "@id": "node/4686763486",
+        "addr:housenumber": "59",
+        "addr:postcode": "2015",
+        "addr:street": "Doody Street",
+        "addr:suburb": "Alexandria",
+        "building": "yes",
+        "name": "Vocus Data Centre",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1931585,
+          -33.9149957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686764434",
+      "properties": {
+        "@id": "node/4686764434",
+        "addr:housenumber": "39",
+        "addr:postcode": "2064",
+        "addr:street": "Herbert Street",
+        "addr:suburb": "Artarmon",
+        "name": "Interactive Data Centre",
+        "operator": "Interactive",
+        "operator:wikidata": "Q137832221",
+        "telecom": "data_center",
+        "website": "https://www.interactive.com.au/services/data-centres/locations/sydney/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1924889,
+          -33.8160216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9354608740",
+      "properties": {
+        "@id": "node/9354608740",
+        "name": "Simtronic",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.6944894,
+          -33.7527992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11057872687",
+      "properties": {
+        "@id": "node/11057872687",
+        "name": "NextDC",
+        "operator": "NextDC",
+        "operator:wikidata": "Q55696290",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0333828,
+          -27.4539952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12517655907",
+      "properties": {
+        "@id": "node/12517655907",
+        "addr:housenumber": "40-50",
+        "addr:postcode": "7010",
+        "addr:state": "TAS",
+        "addr:street": "Innovation Drive",
+        "addr:suburb": "Dowsing Point",
+        "name": "TasmaNet Hobart DC3",
+        "operator": "TasmaNet",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.3041846,
+          -42.8221347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12517655908",
+      "properties": {
+        "@id": "node/12517655908",
+        "addr:housenumber": "67",
+        "addr:postcode": "7170",
+        "addr:state": "TAS",
+        "addr:street": "Kennedy Drive",
+        "addr:suburb": "Cambridge",
+        "name": "42 -24 Cambridge",
+        "operator": "42 - 24 Pty Ltd",
+        "telecom": "data_center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.4652422,
+          -42.8298718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14341421978",
+      "properties": {
+        "@id": "node/14341421978",
+        "addr:housenumber": "133",
+        "addr:street": "Castlereagh Street",
+        "addr:unit": "Level 21",
+        "contact:facebook": "payamdatarecovery",
+        "contact:instagram": "payamdatarecovery",
+        "contact:linkedin": "company/payamdatarecovery",
+        "contact:twitter": "payamdata",
+        "contact:youtube": "payamdatarecovery",
+        "email": "help@payam.com.au",
+        "language:en": "yes",
+        "name": "Payam Data Recovery",
+        "opening_hours": "Mo-Fr 09:00-17:30",
+        "payment:afterpay": "yes",
+        "payment:apple_pay": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:klarna": "yes",
+        "payment:link": "yes",
+        "payment:paypal": "yes",
+        "payment:wire_transfer": "yes",
+        "phone:AU": "+611300444800",
+        "start_date": "1998",
+        "telecom": "data_center",
+        "website": "https://www.payam.com.au/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.209933,
+          -33.8705442
+        ]
+      }
+    }
+  ]
+}

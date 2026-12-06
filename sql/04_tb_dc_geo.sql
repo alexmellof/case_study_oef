@@ -1,5 +1,5 @@
 -- tb_dc_geo (imported with QGIS DB Manager, SRID 4326)
--- Source: OpenStreetMap contributors (ODbL), exported from overpass-turbo.eu on <DATE>
+-- Source: OpenStreetMap contributors (ODbL), exported from overpass-turbo.eu on 2026-12-06
 
 comment on table dc_au.tb_dc_geo is 'Geolocation of datacenters in Australia according to OSM
 Address: https://overpass-turbo.eu/

@@ -1,0 +1,11 @@
+# if you want to download large files (there is a need to due to aussie states shapefiles) the links will be in data/SOURCES.md)
+data/raw/STE_2021_AUST_SHP_GDA94/
+*.zip
+*.backup
+*.dump
+.env
+# OS / editors / Python
+Thumbs.db
+.vscode/
+.venv/
+__pycache__/

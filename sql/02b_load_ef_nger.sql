@@ -1,0 +1,1 @@
+\copy dc_au.tb_ef_nger from 'data/raw/nga_2024_table1_scope2.csv' with (format csv, header true, delimiter ';')

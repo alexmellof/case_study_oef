@@ -1,0 +1,1 @@
+# How much do data centres emit? Australia, FY2024-25

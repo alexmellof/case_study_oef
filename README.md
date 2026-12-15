@@ -33,11 +33,19 @@
 
 ## How to run
 Requirements: PostgreSQL 17 + PostGIS 3.5 and QGIS 3.40 (uses the ogr2ogr from QGIS).
-1. Download the ABS states shapefile (link in `data/SOURCES.md`) into `data/raw/STE_2021_AUST_SHP_GDA94/`.
-2. Create an empty database and run, from the repository folder:
-
-    $env:PGPASSWORD = Read-Host "Postgres password"
-    .\load_raw.ps1 -db dc_emissions
+1. Download the ABS states shapefile (GDA2020, link in `data/SOURCES.md`) and unzip the whole archive (.shp, .shx, .dbf, .prj) into `data/raw/STE_2021_AUST_SHP_GDA2020/`.
+2. Create an empty database named `dc_emissions` (the first script enables PostGIS). In PowerShell:
+   ```powershell
+   & "C:\Program Files\PostgreSQL\17\bin\createdb.exe" -U postgres dc_emissions
+   ```
+3. From the repository folder, store your database password for this session (type it when asked):
+   ```powershell
+   $env:PGPASSWORD = Read-Host "Postgres password"
+   ```
+4. In the same folder, run:
+   ```powershell
+   .\load_raw.ps1 -db dc_emissions
+   ```
 
 The last script (`sql/99_checks.sql`) prints the checks and the totals by company.
 

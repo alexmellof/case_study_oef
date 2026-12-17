@@ -5,6 +5,7 @@
 param([string]$db = "dc_emissions")
 $psql    = "C:\Program Files\PostgreSQL\17\bin\psql.exe"
 $qgis    = "C:\Program Files\QGIS 3.40.8"
+if (-not (Test-Path data/raw/STE_2021_AUST_SHP_GDA2020/STE_2021_AUST_GDA2020.shx)) { throw "ABS shapefile not found: unzip the whole archive into data/raw/STE_2021_AUST_SHP_GDA2020 (link in data/SOURCES.md)" }
 $ogr2ogr = "$qgis\bin\ogr2ogr.exe"
 $pg      = "PG:host=localhost port=5432 dbname=$db user=postgres"
 # ogr2ogr must use the PROJ/GDAL data of QGIS, not the one of PostgreSQL
@@ -18,8 +19,9 @@ Invoke-Sql sql/01b_load_company_emissions.sql
 Invoke-Sql sql/02_tb_ef_nger.sql
 Invoke-Sql sql/02b_load_ef_nger.sql
 
-# ABS states: download the zip (link in sql/03) and unzip into data/raw/STE_2021_AUST_SHP_GDA94
-& $ogr2ogr -f PostgreSQL $pg data/raw/STE_2021_AUST_SHP_GDA94/STE_2021_AUST_GDA2020.shp -nln dc_au.tb_aussie_states_geo -overwrite -lco FID=id_state -lco GEOMETRY_NAME=geom -lco LAUNDER=NO -nlt MULTIPOLYGON -t_srs EPSG:4326 -sql "select * from STE_2021_AUST_GDA2020"
+# ABS states: download the zip (link in sql/03) and unzip into data/raw/STE_2021_AUST_SHP_GDA2020
+& $ogr2ogr -f PostgreSQL $pg data/raw/STE_2021_AUST_SHP_GDA2020/STE_2021_AUST_GDA2020.shp -nln dc_au.tb_aussie_states_geo -overwrite -lco FID=id_state -lco GEOMETRY_NAME=geom -lco LAUNDER=NO -nlt MULTIPOLYGON -t_srs EPSG:4326 -sql "select * from STE_2021_AUST_GDA2020"
+if ($LASTEXITCODE -ne 0) { throw "ogr2ogr failed: ABS states shapefile" }
 Invoke-Sql sql/03_tb_aussie_states_geo.sql
 
 # OSM data centres (file committed in data/raw, ODbL)

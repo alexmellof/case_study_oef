@@ -1,5 +1,5 @@
 # if you want to download large files (there is a need to due to aussie states shapefiles) the links will be in data/SOURCES.md)
-data/raw/STE_2021_AUST_SHP_GDA94/
+data/raw/STE_2021_AUST_SHP_GDA2020/
 *.zip
 *.backup
 *.dump
